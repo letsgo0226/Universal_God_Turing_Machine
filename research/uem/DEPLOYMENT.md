@@ -1,0 +1,5 @@
+# UEM native deployment proposal
+Public repository, standard hosted Ubuntu only, no paid APIs or runners. Preserve existing workflows and permissions. No automatic merge.
+Offline gate: from research/uem run python3 model.py, python3 parallel.py, python3 test_dream.py, python3 checkpoint.py. The checkpoint contains synthetic data only.
+After independent review and owner-approved merge, propose adding these bounded tests to the existing verification job. Use the existing scheduled research cycle and its authorized Issues ledger for a compact checkpoint, and the existing Pages snapshot for static display. Do not enable Pages, change permissions, create scheduled jobs or publish until separately reviewed. No external deploy or secrets. Schedule delivery is best effort, not continuous service.
+Current limitations: finite affine prefix and three finite bijective worlds; no universal solver, consciousness, resurrection or physical claims. Independent implementation of verification is not third-party review. No private experiences. Equal observation counts are not equal compute budgets.
